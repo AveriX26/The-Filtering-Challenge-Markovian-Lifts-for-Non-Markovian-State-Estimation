@@ -1,0 +1,2 @@
+# The-Filtering-Challenge-Markovian-Lifts-for-Non-Markovian-State-Estimation
+Filtering latent states of rough volatility models is a notorious problem in quantitative finance: the fractional Brownian motion that drives volatility is non‑Markovian, breaking the recursions that make standard filters. This project resolves that bottleneck by replacing the non‑Markovian process with a high‑dimensional Markovian lift.
